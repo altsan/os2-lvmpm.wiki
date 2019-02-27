@@ -9,11 +9,12 @@ basically has two aspects:
 
 1. Improved device management for direct attached storage that doesn't
    assign drive letters automatically to partitions based on their MBR
-   geometry, but instead allows them to be freely configured.
+   geometry, but instead allows them to be freely configured using...
 
 2. A new management interface for creating and managing disks, partitions,
    and volumes, which replaces the old FDISK tool.  This itself has
    several components:
+
    a. A text (console) based interface, LVM.EXE.
    b. A graphical user interface.
    c. An API library, LVM.DLL, which implements the functions used by both
